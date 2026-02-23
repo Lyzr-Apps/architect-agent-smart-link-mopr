@@ -1,0 +1,56 @@
+{
+  "agents": [
+    {
+      "agent_id": "699c15815fe612bb54ad1bc4",
+      "name": "Email Agent",
+      "description": "Manages Gmail operations — fetches emails, sends new emails, replies to threads, searches contacts. Handles all email-related user requests conversationally.",
+      "model": "gpt-4.1",
+      "provider_id": "openai",
+      "temperature": 0.3,
+      "top_p": 1,
+      "agent_type": "json",
+      "tools": ["GMAIL_FETCH_EMAILS", "GMAIL_SEND_EMAIL", "GMAIL_REPLY_TO_THREAD", "GMAIL_SEARCH_PEOPLE", "GMAIL_GET_CONTACTS"],
+      "tool_source": "composio",
+      "tool_name": "gmail"
+    },
+    {
+      "agent_id": "699c15827e4724d07b489b24",
+      "name": "Calendar Agent",
+      "description": "Manages Google Calendar — creates events, finds events, checks free/busy slots, deletes events, and removes attendees.",
+      "model": "gpt-4.1",
+      "provider_id": "openai",
+      "temperature": 0.3,
+      "top_p": 1,
+      "agent_type": "json",
+      "tools": ["GOOGLECALENDAR_CREATE_EVENT", "GOOGLECALENDAR_FIND_EVENT", "GOOGLECALENDAR_DELETE_EVENT", "GOOGLECALENDAR_FIND_FREE_SLOTS", "GOOGLECALENDAR_LIST_CALENDARS", "GOOGLECALENDAR_REMOVE_ATTENDEE"],
+      "tool_source": "composio",
+      "tool_name": "googlecalendar"
+    },
+    {
+      "agent_id": "699c158359f31c464256c841",
+      "name": "Slack Agent",
+      "description": "Manages Slack communication — lists channels, sends messages, fetches conversation history, searches messages, and manages reactions.",
+      "model": "gpt-4.1",
+      "provider_id": "openai",
+      "temperature": 0.3,
+      "top_p": 1,
+      "agent_type": "json",
+      "tools": ["SLACK_CHAT_POST_MESSAGE", "SLACK_LIST_ALL_CHANNELS", "SLACK_FETCH_CONVERSATION_HISTORY", "SLACK_FIND_CHANNELS", "SLACK_FIND_USERS", "SLACK_ADD_REACTION_TO_AN_ITEM"],
+      "tool_source": "composio",
+      "tool_name": "slack"
+    },
+    {
+      "agent_id": "699c15837e4724d07b489b29",
+      "name": "CRM Agent",
+      "description": "Manages HubSpot CRM — creates contacts, fetches contact details, creates companies, creates deals, creates tickets, and archives records.",
+      "model": "gpt-4.1",
+      "provider_id": "openai",
+      "temperature": 0.3,
+      "top_p": 1,
+      "agent_type": "json",
+      "tools": ["HUBSPOT_CREATE_CONTACT", "HUBSPOT_FETCH_CONTACT_DETAILS_BY_ID", "HUBSPOT_CREATE_COMPANY", "HUBSPOT_CREATE_DEAL", "HUBSPOT_CREATE_TICKET", "HUBSPOT_ARCHIVE_CONTACT_BY_ID"],
+      "tool_source": "composio",
+      "tool_name": "hubspot"
+    }
+  ]
+}

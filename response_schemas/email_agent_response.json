@@ -1,0 +1,36 @@
+{
+  "agent_name": "Email Agent",
+  "agent_id": "699c15815fe612bb54ad1bc4",
+  "description": "Manages Gmail operations \u2014 fetches emails, sends new emails, replies to threads, searches contacts. Handles all email-related user requests conversationally.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "message": "string",
+    "action_performed": "string",
+    "emails": [
+      {
+        "sender": "string",
+        "subject": "string",
+        "snippet": "string",
+        "date": "string",
+        "thread_id": "string"
+      }
+    ],
+    "confirmation": "string"
+  },
+  "example_response": {
+    "message": "The agent's response message",
+    "action_performed": "What action was taken (fetch, send, reply, search, none)",
+    "emails": [
+      {
+        "sender": "sample string",
+        "subject": "sample string",
+        "snippet": "sample string",
+        "date": "sample string",
+        "thread_id": "sample string"
+      }
+    ],
+    "confirmation": "Confirmation message for actions taken"
+  }
+}

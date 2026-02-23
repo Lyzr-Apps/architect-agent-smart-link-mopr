@@ -1,0 +1,48 @@
+{
+  "agent_name": "Slack Agent",
+  "agent_id": "699c158359f31c464256c841",
+  "description": "Manages Slack communication \u2014 lists channels, sends messages, fetches conversation history, searches messages, and manages reactions.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "message": "string",
+    "action_performed": "string",
+    "messages": [
+      {
+        "sender": "string",
+        "content": "string",
+        "channel": "string",
+        "timestamp": "string"
+      }
+    ],
+    "channels": [
+      {
+        "name": "string",
+        "id": "string",
+        "member_count": "string"
+      }
+    ],
+    "confirmation": "string"
+  },
+  "example_response": {
+    "message": "The agent's response message",
+    "action_performed": "What action was taken (send, list_channels, fetch_history, search, none)",
+    "messages": [
+      {
+        "sender": "sample string",
+        "content": "sample string",
+        "channel": "sample string",
+        "timestamp": "sample string"
+      }
+    ],
+    "channels": [
+      {
+        "name": "sample string",
+        "id": "sample string",
+        "member_count": "sample string"
+      }
+    ],
+    "confirmation": "Confirmation message for actions taken"
+  }
+}

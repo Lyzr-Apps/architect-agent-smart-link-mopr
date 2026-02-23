@@ -1,0 +1,21 @@
+{
+  "agent_name": "Calendar Agent",
+  "agent_id": "699c15827e4724d07b489b24",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "response_schema": {
+    "message": "string",
+    "action_performed": "string",
+    "events": [
+      {
+        "title": "string",
+        "start_time": "string",
+        "end_time": "string",
+        "attendees": "string",
+        "event_id": "string"
+      }
+    ],
+    "confirmation": "string"
+  }
+}

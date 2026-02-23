@@ -1,0 +1,52 @@
+{
+  "agent_name": "CRM Agent",
+  "agent_id": "699c15837e4724d07b489b29",
+  "description": "Manages HubSpot CRM \u2014 creates contacts, fetches contact details, creates companies, creates deals, creates tickets, and archives records.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "message": "string",
+    "action_performed": "string",
+    "contacts": [
+      {
+        "name": "string",
+        "email": "string",
+        "company": "string",
+        "role": "string",
+        "contact_id": "string"
+      }
+    ],
+    "deals": [
+      {
+        "deal_name": "string",
+        "amount": "string",
+        "stage": "string",
+        "deal_id": "string"
+      }
+    ],
+    "confirmation": "string"
+  },
+  "example_response": {
+    "message": "The agent's response message",
+    "action_performed": "What action was taken (create_contact, fetch_contact, create_company, create_deal, create_ticket, archive, none)",
+    "contacts": [
+      {
+        "name": "sample string",
+        "email": "sample string",
+        "company": "sample string",
+        "role": "sample string",
+        "contact_id": "sample string"
+      }
+    ],
+    "deals": [
+      {
+        "deal_name": "sample string",
+        "amount": "sample string",
+        "stage": "sample string",
+        "deal_id": "sample string"
+      }
+    ],
+    "confirmation": "Confirmation message for actions taken"
+  }
+}

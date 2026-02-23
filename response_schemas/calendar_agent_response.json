@@ -1,0 +1,36 @@
+{
+  "agent_name": "Calendar Agent",
+  "agent_id": "699c15827e4724d07b489b24",
+  "description": "Manages Google Calendar \u2014 creates events, finds events, checks free/busy slots, deletes events, and removes attendees.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "message": "string",
+    "action_performed": "string",
+    "events": [
+      {
+        "title": "string",
+        "start_time": "string",
+        "end_time": "string",
+        "attendees": "string",
+        "event_id": "string"
+      }
+    ],
+    "confirmation": "string"
+  },
+  "example_response": {
+    "message": "The agent's response message",
+    "action_performed": "What action was taken (create, find, delete, check_slots, none)",
+    "events": [
+      {
+        "title": "sample string",
+        "start_time": "sample string",
+        "end_time": "sample string",
+        "attendees": "sample string",
+        "event_id": "sample string"
+      }
+    ],
+    "confirmation": "Confirmation message for actions taken"
+  }
+}
